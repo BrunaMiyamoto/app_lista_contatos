@@ -18,8 +18,8 @@ Aplicativo de agenda de contatos desenvolvido durante as aulas do curso Técnico
 ## 🚀 Como executar
 
 ```bash
-git clone https://github.com/BrunaMiyamoto/[nome-do-repo].git
-cd [nome-do-repo]
+git clone https://github.com/BrunaMiyamoto/app_lista_contatos.git
+cd app_lista_contatos
 flutter pub get
 flutter run
 ```
